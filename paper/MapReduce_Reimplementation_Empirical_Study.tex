@@ -122,7 +122,8 @@ scale-out deployments, are not well suited to.
 This paper reports on x-map-reduce, a from-scratch re-implementation of
 the MapReduce model in C++20 targeted at commodity multiprocessors, and on
 what happens when it is measured. We did not set out to build a faster
-MapReduce; we set out to understand one.
+MapReduce; we set out to understand one. The implementation is openly
+available at \url{https://github.com/Bannirui/x-map-reduce}.
 
 The headline result is negative and, we think, instructive. Adding workers
 helps far less than the model suggests: six workers complete a 10\,MB
